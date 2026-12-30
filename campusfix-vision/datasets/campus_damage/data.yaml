@@ -1,0 +1,11 @@
+# Relative to this file. The training runner resolves it at run time.
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names:
+  0: structural_damage
+  1: water_damage
+  2: electrical_damage
+  3: furniture_damage
+  4: ceiling_damage

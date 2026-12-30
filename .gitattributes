@@ -1,0 +1,5 @@
+campus-backend/mvnw text eol=lf
+campus-backend/mvnw.cmd text eol=crlf
+campus-backend/src/main/resources/db/migration/*.sql text eol=lf
+# The experiment runner hashes the raw dataset specification bytes.
+campusfix-vision/datasets/campus_damage/data.yaml text eol=lf
